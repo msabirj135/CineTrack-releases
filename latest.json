@@ -1,6 +1,6 @@
 {
-  "version": "4.14",
-  "notes": "- Diary fits larger system fonts: episode ranges and date labels no longer get cut off",
-  "apk": "CineTrack-4.14.apk",
+  "version": "5.0",
+  "notes": "- CineTrack 5.0: a milestone for everything since 4.0: Diary, streaks, alerts, sync, rewatches and more\n- Diary month names are in the accent colour, so a new month stands out\n- Diary fits larger system fonts: episode ranges and date labels no longer get cut off",
+  "apk": "CineTrack-5.0.apk",
   "size": 4192101
 }
