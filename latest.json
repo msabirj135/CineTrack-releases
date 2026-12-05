@@ -1,6 +1,6 @@
 {
-  "version": "4.6",
-  "notes": "- Update CineTrack from inside the app\n- The TMDB key syncs across your devices",
-  "apk": "CineTrack-4.6.apk",
+  "version": "4.7",
+  "notes": "- Smoother scrolling in big libraries\n- Delete your cloud copy from Settings\n- A What's new card after each update",
+  "apk": "CineTrack-4.7.apk",
   "size": 4120725
 }
