@@ -1,6 +1,6 @@
 {
-  "version": "4.11",
-  "notes": "- Removed a title by mistake? Tap Undo\n- Settings → Restore one title: bring back a single title from a backup",
-  "apk": "CineTrack-4.11.apk",
+  "version": "4.12",
+  "notes": "- + button on the home page to add a title\n- Recently watched row on the home page\n- Diary: your watching streak 🔥\n- Diary: streaming platform on series cards",
+  "apk": "CineTrack-4.12.apk",
   "size": 4175717
 }
