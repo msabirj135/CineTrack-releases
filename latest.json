@@ -1,6 +1,6 @@
 {
   "version": "4.8",
-  "notes": "New episode alerts (turn on in Settings → Notifications)\nLive sync: changes from your other device appear in seconds\nLog rewatches of whole series\nShare your Year in review from Stats\nDiscover: “For you” picks from your 8+ ratings\nPlan to watch: filter by streaming platform\nTwo-column title pages on tablets",
-  "apk": "https://raw.githubusercontent.com/msabirj135/CineTrack-releases/main/CineTrack-4.8.apk",
+  "notes": "- New episode alerts (turn on in Settings → Notifications)\n- Live sync: changes from your other device appear in seconds\n- Log rewatches of whole series\n- Share your Year in review from Stats\n- Discover: “For you” picks from your 8+ ratings\n- Plan to watch: filter by streaming platform\n- Two-column title pages on tablets",
+  "apk": "CineTrack-4.8.apk",
   "size": 4154069
 }
