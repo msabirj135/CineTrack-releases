@@ -1,0 +1,6 @@
+{
+  "version": "4.6",
+  "notes": "- Update CineTrack from inside the app\n- The TMDB key syncs across your devices",
+  "apk": "CineTrack-4.6.apk",
+  "size": 4120725
+}
