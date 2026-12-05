@@ -1,6 +1,6 @@
 {
-  "version": "4.10",
-  "notes": "- Bottom bar shows every tab's name\n- Continue watching: “3 left this season”, “Season finale” and more\n- Long-press the app icon for Search, Diary and your current show",
-  "apk": "CineTrack-4.10.apk",
-  "size": 4156205
+  "version": "4.11",
+  "notes": "- Removed a title by mistake? Tap Undo\n- Settings → Restore one title: bring back a single title from a backup",
+  "apk": "CineTrack-4.11.apk",
+  "size": 4175717
 }
