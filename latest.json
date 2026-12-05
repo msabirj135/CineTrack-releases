@@ -1,6 +1,6 @@
 {
-  "version": "4.12",
-  "notes": "- + button on the home page to add a title\n- Recently watched row on the home page\n- Diary: your watching streak 🔥\n- Diary: streaming platform on series cards",
-  "apk": "CineTrack-4.12.apk",
-  "size": 4175717
+  "version": "4.13",
+  "notes": "- Diary redesign: months with summaries, date badges, slimmer cards\n- Stats: streaks (longest, current, days watched, favourite day)\n- Year in review card shows your longest streak",
+  "apk": "CineTrack-4.13.apk",
+  "size": 4192101
 }
