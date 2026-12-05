@@ -1,6 +1,6 @@
 {
-  "version": "4.13",
-  "notes": "- Diary redesign: months with summaries, date badges, slimmer cards\n- Stats: streaks (longest, current, days watched, favourite day)\n- Year in review card shows your longest streak",
-  "apk": "CineTrack-4.13.apk",
+  "version": "4.14",
+  "notes": "- Diary fits larger system fonts: episode ranges and date labels no longer get cut off",
+  "apk": "CineTrack-4.14.apk",
   "size": 4192101
 }
