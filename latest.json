@@ -1,6 +1,6 @@
 {
-  "version": "5.1",
-  "notes": "- Your own lists: make one (like “Before Doomsday”), add films and series, and tick them off one by one\n- Count down to a release, with progress, time left and the pace to finish in time\n- Ticking a film logs it in your Diary; add any title to a list from its page",
-  "apk": "CineTrack-5.1.apk",
-  "size": 4257633
+  "version": "5.2",
+  "notes": "- Lists: ticking a film you've already watched asks whether to use that watch or log a rewatch\n- Lists: tap a ticked title's date to change it; the Diary date moves with it",
+  "apk": "CineTrack-5.2.apk",
+  "size": 4257637
 }
