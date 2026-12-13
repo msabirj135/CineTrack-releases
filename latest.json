@@ -1,6 +1,6 @@
 {
-  "version": "5.0",
-  "notes": "- CineTrack 5.0: a milestone for everything since 4.0: Diary, streaks, alerts, sync, rewatches and more\n- Diary month names are in the accent colour, so a new month stands out\n- Diary fits larger system fonts: episode ranges and date labels no longer get cut off",
-  "apk": "CineTrack-5.0.apk",
-  "size": 4192101
+  "version": "5.1",
+  "notes": "- Your own lists: make one (like “Before Doomsday”), add films and series, and tick them off one by one\n- Count down to a release, with progress, time left and the pace to finish in time\n- Ticking a film logs it in your Diary; add any title to a list from its page",
+  "apk": "CineTrack-5.1.apk",
+  "size": 4257633
 }
