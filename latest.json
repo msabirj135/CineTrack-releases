@@ -1,6 +1,6 @@
 {
-  "version": "5.2",
-  "notes": "- Lists: ticking a film you've already watched asks whether to use that watch or log a rewatch\n- Lists: tap a ticked title's date to change it; the Diary date moves with it",
-  "apk": "CineTrack-5.2.apk",
-  "size": 4257637
+  "version": "5.3",
+  "notes": "- Lists: series go in season by season (pick which seasons), each with its own episode progress\n- Ticking a season marks only the episodes you haven't watched; finishing a season anywhere ticks it off\n- Series already in your lists are split into seasons the next time you open the list",
+  "apk": "CineTrack-5.3.apk",
+  "size": 4274021
 }
