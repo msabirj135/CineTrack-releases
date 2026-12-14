@@ -1,6 +1,6 @@
 {
-  "version": "5.8",
-  "notes": "- Library: quick cards for the next title in your list and episodes out this week\n- Settings: tidier order, “Sync now” up front, TMDB folded away once the key is saved, risky actions in a Danger zone\n- Restore one title: posters and a search field\n- Stats: an odd highlight tile now fills the row",
-  "apk": "CineTrack-5.8.apk",
+  "version": "5.9",
+  "notes": "- Lists: “Hide watched” is saved with the list, so it follows you to your other phone\n- Dates follow your phone’s language\n- Library, Diary and Stats share one view of your history, so switching tabs is quicker",
+  "apk": "CineTrack-5.9.apk",
   "size": 4290405
 }
