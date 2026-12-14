@@ -1,6 +1,6 @@
 {
-  "version": "5.6",
-  "notes": "- Lists: watched titles are compact and quiet (one tick, grey date), so Up next stands out\n- “6 watched · Hide” folds watched titles away; each list remembers it\n- Change a watch date by tapping it, or from the long-press menu",
-  "apk": "CineTrack-5.6.apk",
-  "size": 4274021
+  "version": "5.7",
+  "notes": "- Episodes: “Unmark all” and the other season actions moved to the ⋮ menu, with Undo\n- Episodes: watched ones are compact and quiet; tap the date to change it\n- Title page: shorter artwork, Refresh in the ⋮ menu, a small status chip for watched films\n- Diary: a quiet “+ platform” instead of red “Add platform”",
+  "apk": "CineTrack-5.7.apk",
+  "size": 4290405
 }
