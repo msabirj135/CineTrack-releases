@@ -1,6 +1,6 @@
 {
-  "version": "7.0",
-  "notes": "- CineTrack is now Interval: a new name, icon and look, and everything since 6.0 in one place\n- Lights down: deep ink blue with warm amber, the Manrope typeface and rounder cards, in dark and light\n- A new launch intro: the dot of the i drops, the logo appears and the tagline writes itself (tap to skip; Settings → Appearance turns it off)\n- New pause icon, with a themed version for Android's themed icons, a matching notification icon and amber shortcuts\n- Old CineTrack backups and auto backups still restore; new ones are named Interval\n- Updates show up sooner: checked every time you open the app and every few hours in the background, with a notification and a dot on Settings\n- “Downloaded” is now your Stash: films from your own files, in the watch sheet, Diary, Lists and Stats",
-  "apk": "Interval-7.0.apk",
+  "version": "7.1",
+  "notes": "- Lists: a season stays ticked only while all its aired episodes are watched; unmark one (or a new one airs) and it's back in Up next",
+  "apk": "Interval-7.1.apk",
   "size": 4360337
 }
