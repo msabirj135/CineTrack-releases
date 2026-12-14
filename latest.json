@@ -1,6 +1,6 @@
 {
-  "version": "5.5",
-  "notes": "- Lists: watched titles get a tick badge instead of being struck through\n- Lists: reordering is its own mode (⋮ → Reorder), so scrolling can't move titles by accident\n- Long-press a title for Move to top, Move up/down, Reorder or Remove",
-  "apk": "CineTrack-5.5.apk",
+  "version": "5.6",
+  "notes": "- Lists: watched titles are compact and quiet (one tick, grey date), so Up next stands out\n- “6 watched · Hide” folds watched titles away; each list remembers it\n- Change a watch date by tapping it, or from the long-press menu",
+  "apk": "CineTrack-5.6.apk",
   "size": 4274021
 }
