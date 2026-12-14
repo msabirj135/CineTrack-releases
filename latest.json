@@ -1,6 +1,6 @@
 {
-  "version": "5.9",
-  "notes": "- Lists: “Hide watched” is saved with the list, so it follows you to your other phone\n- Dates follow your phone’s language\n- Library, Diary and Stats share one view of your history, so switching tabs is quicker",
-  "apk": "CineTrack-5.9.apk",
-  "size": 4290405
+  "version": "5.10",
+  "notes": "- Library: Movies, Shows and hours watched are back; Up next is one slim row and shows the next episode (Loki · S1 E3)\n- Discover: New in India — what's in theatres, coming soon, and the latest on Netflix, Prime Video, JioHotstar and more\n- Discover: pick a language for New in India (remembered); “For you” is gone",
+  "apk": "CineTrack-5.10.apk",
+  "size": 4306789
 }
