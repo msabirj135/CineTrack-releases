@@ -1,6 +1,6 @@
 {
-  "version": "5.11",
-  "notes": "",
-  "apk": "CineTrack-5.11.apk",
+  "version": "6.0",
+  "notes": "- CineTrack 6.0: everything since 5.0 in one place\n- Your own lists: tick off films and series season by season, count down to a date, reorder, hide watched (synced)\n- Discover: New in India — in theatres, coming soon and the latest on each streaming platform, by language\n- Coming-soon titles show their India release date on the title page, and Discover sorts by it\n- Discover titles get two lines, so they're no longer cut off\n- A calmer Library, Diary, episode list and Settings, and quicker tab switching",
+  "apk": "CineTrack-6.0.apk",
   "size": 4306789
 }
