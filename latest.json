@@ -1,6 +1,6 @@
 {
-  "version": "5.4",
-  "notes": "- Lists: no more swipe to remove (too easy by accident). Long-press a title and tap “Remove from list” instead",
-  "apk": "CineTrack-5.4.apk",
+  "version": "5.5",
+  "notes": "- Lists: watched titles get a tick badge instead of being struck through\n- Lists: reordering is its own mode (⋮ → Reorder), so scrolling can't move titles by accident\n- Long-press a title for Move to top, Move up/down, Reorder or Remove",
+  "apk": "CineTrack-5.5.apk",
   "size": 4274021
 }
