@@ -1,6 +1,6 @@
 {
-  "version": "7.2",
-  "notes": "- Lists: “hours left” is closer to the truth: seasons count each remaining episode's real length, only episodes that have aired count, and shows with no runtime on TMDB no longer count as 0\n- Films and shows added while offline get their runtime when you next open the list",
-  "apk": "Interval-7.2.apk",
+  "version": "7.3",
+  "notes": "- Scrolling no longer runs under the clock and battery icons: a solid strip sits behind the status bar, and month and year headers stick just below it",
+  "apk": "Interval-7.3.apk",
   "size": 4360337
 }
