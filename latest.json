@@ -1,6 +1,6 @@
 {
-  "version": "7.1",
-  "notes": "- Lists: a season stays ticked only while all its aired episodes are watched; unmark one (or a new one airs) and it's back in Up next",
-  "apk": "Interval-7.1.apk",
+  "version": "7.2",
+  "notes": "- Lists: “hours left” is closer to the truth: seasons count each remaining episode's real length, only episodes that have aired count, and shows with no runtime on TMDB no longer count as 0\n- Films and shows added while offline get their runtime when you next open the list",
+  "apk": "Interval-7.2.apk",
   "size": 4360337
 }
