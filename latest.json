@@ -1,6 +1,6 @@
 {
-  "version": "6.1",
-  "notes": "- “Downloaded” is now your Stash: films from your own files, with a box icon, in the watch sheet, Diary, Lists and Stats",
-  "apk": "CineTrack-6.1.apk",
-  "size": 4306789
+  "version": "6.2",
+  "notes": "- Updates show up sooner: checked every time you open CineTrack, and every few hours in the background with a notification\n- A dot on Settings while an update is waiting; “Later” hides the card for a day\n- Settings → About: turn automatic update checks off if you like",
+  "apk": "CineTrack-6.2.apk",
+  "size": 4323173
 }
