@@ -1,6 +1,6 @@
 {
-  "version": "7.3",
-  "notes": "- Scrolling no longer runs under the clock and battery icons: a solid strip sits behind the status bar, and month and year headers stick just below it",
-  "apk": "Interval-7.3.apk",
-  "size": 4360337
+  "version": "7.4",
+  "notes": "",
+  "apk": "Interval-7.4.apk",
+  "size": 4376721
 }
