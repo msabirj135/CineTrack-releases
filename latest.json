@@ -1,6 +1,6 @@
 {
-  "version": "7.4",
-  "notes": "",
-  "apk": "Interval-7.4.apk",
+  "version": "7.5",
+  "notes": "- Diary calendar: simpler, one colour for watched days and an outline for today",
+  "apk": "Interval-7.5.apk",
   "size": 4376721
 }
