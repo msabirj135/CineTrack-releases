@@ -1,6 +1,6 @@
 {
-  "version": "7.5",
-  "notes": "- Diary calendar: simpler, one colour for watched days and an outline for today",
-  "apk": "Interval-7.5.apk",
+  "version": "7.6",
+  "notes": "- Stats: Busiest month shows how many films and episodes you watched that month; tap it to open the month in the Diary calendar",
+  "apk": "Interval-7.6.apk",
   "size": 4376721
 }
