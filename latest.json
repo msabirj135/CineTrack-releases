@@ -1,6 +1,6 @@
 {
-  "version": "7.6",
-  "notes": "- Stats: Busiest month shows how many films and episodes you watched that month; tap it to open the month in the Diary calendar",
-  "apk": "Interval-7.6.apk",
+  "version": "7.7",
+  "notes": "- Library: a newly watched title shows at the start of Recently watched instead of hiding off the edge",
+  "apk": "Interval-7.7.apk",
   "size": 4376721
 }
