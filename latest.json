@@ -1,6 +1,6 @@
 {
-  "version": "8.0",
-  "notes": "- Interval 8.0: a cleaner Stats page, and everything since 7.0 in one place",
-  "apk": "Interval-8.0.apk",
+  "version": "8.1",
+  "notes": "- Lists: a tidier page: theatre and each platform side by side under Where you watched, months in one By month row, and shorter list cards\n- Lists: a list opens on what's still to watch, with Up next at the top and the watched titles folded below; add titles with the + at the top",
+  "apk": "Interval-8.1.apk",
   "size": 4376721
 }
