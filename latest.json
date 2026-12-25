@@ -1,6 +1,6 @@
 {
-  "version": "7.8",
-  "notes": "- Discover: release dates under the posters are no longer cut off\n- Streaming: an All chip shows the latest on every platform, with where each title streams\n- Lists: titles you add go into your library as Plan to watch; ticked off they're Completed, unticked they're Plan to watch again\n- Lists: ticking off a film opens its watch sheet for the date, where you watched it and your rating; finishing a show asks for its rating",
-  "apk": "Interval-7.8.apk",
+  "version": "7.9",
+  "notes": "- Stats: Busiest month is now the month you watched the most hours, shown on the tile",
+  "apk": "Interval-7.9.apk",
   "size": 4376721
 }
