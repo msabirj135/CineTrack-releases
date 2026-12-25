@@ -1,6 +1,6 @@
 {
-  "version": "7.9",
-  "notes": "- Stats: Busiest month is now the month you watched the most hours, shown on the tile",
-  "apk": "Interval-7.9.apk",
+  "version": "8.0",
+  "notes": "- Interval 8.0: a cleaner Stats page, and everything since 7.0 in one place",
+  "apk": "Interval-8.0.apk",
   "size": 4376721
 }
