@@ -1,6 +1,6 @@
 {
-  "version": "9.2",
-  "notes": "- Library: your movies, shows and hours watched are back in a quiet line under the title; tap it for Stats",
-  "apk": "Interval-9.2.apk",
-  "size": 4376721
+  "version": "9.3",
+  "notes": "- Lists: Coming up shows the next new episode of each show you're caught up on (it moved here from the Diary)\n- Lists: a Watchlist of everything on Plan to watch, with how long it'd take to watch it all\n- Lists: Favourites gathers everything you rated 9 or 10; both open a poster page with Movies and Shows",
+  "apk": "Interval-9.3.apk",
+  "size": 4393105
 }
