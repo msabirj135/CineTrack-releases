@@ -1,6 +1,6 @@
 {
-  "version": "8.2",
-  "notes": "- Library: a calmer page that gets to your titles sooner: just search and settings at the top, with Sort next to the status chips\n- Library: one Up next row, with your list's next title as its first card and smaller cards for the shows with episodes waiting\n- Library: Recently watched is slimmer and shows each title once",
-  "apk": "Interval-8.2.apk",
+  "version": "8.3",
+  "notes": "- Diary: about twice as many entries per screen: each month is one card with thin lines between days, and smaller posters\n- Diary: your streak is one slim line with the last 7 days as dots, and the next episode airing is one line too (+N shows the rest)\n- Diary: no add-the-place prompts on every row; tap a film to edit its viewing, or open a show to add where you watch it",
+  "apk": "Interval-8.3.apk",
   "size": 4376721
 }
