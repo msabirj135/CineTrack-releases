@@ -1,6 +1,6 @@
 {
-  "version": "8.7",
-  "notes": "- Library: Recently watched captions use two lines, so \\\"5 eps · S2 E2–E6\\\" shows in full; the tick before dates in the grid is gone\n- Lists: Where you watched is replaced by one Theatre card (platforms are on Stats)\n- Lists: By month folds every year to one line with its titles and hours; each month shows its hours too",
-  "apk": "Interval-8.7.apk",
+  "version": "8.8",
+  "notes": "- By month moved into the Diary: tap a month's name for its page, or use the new Jump to a month button to go straight to any month\n- Diary: each month also shows how many shows and how many hours\n- Lists: roomier cards with a row of large posters, what's next first\n- Library: Recently watched captions sit right under their titles",
+  "apk": "Interval-8.8.apk",
   "size": 4376721
 }
