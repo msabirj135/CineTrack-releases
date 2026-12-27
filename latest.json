@@ -1,6 +1,6 @@
 {
-  "version": "8.4",
-  "notes": "- Library: Recently watched titles show in full again (up to two lines)\n- Diary: long titles and theatre names show in full, moving to their own line when needed; rows have a little more room\n- Lists: By month is a grid of months under each year; earlier years open with a tap. Place cards no longer cut off their counts",
-  "apk": "Interval-8.4.apk",
+  "version": "8.5",
+  "notes": "- Library and Diary are back to how they were in 8.1, and By month is a sideways row again",
+  "apk": "Interval-8.5.apk",
   "size": 4376721
 }
