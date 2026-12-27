@@ -1,6 +1,6 @@
 {
-  "version": "9.0",
-  "notes": "- Library: a calmer header with search, + Add a title and settings, and a greeting by name. One Up next row, led by your list's next title. Recently watched shows each title once, with full titles and captions. Sort sits beside the status chips\n- Diary: one card per month with full titles and theatre names, and month lines with shows and hours. Tap a month for its page, or use Jump to a month to go straight to any month. Slim streak and Next airing lines. Under Theatre, a chip per theatre\n- Lists: just your own lists, as roomy cards with a row of large posters. A list's page leads with Up next and folds what's watched\n- Fixes: titles, captions, counts and theatre names no longer get cut off",
-  "apk": "Interval-9.0.apk",
+  "version": "9.1",
+  "notes": "- Stats: a calmer page. Highlights are one card with three lines, the hours card and Activity chart are shorter, and Habits shows your longest streak, days watched and one line about your habits\n- Stats: Where you watched lists five places, one line each, with Show all for the rest; Taste shows your top five genres\n- Stats: cards are now Hours, Highlights, Activity, Where, Taste, Habits; and it's \\\"an 8\\\" now",
+  "apk": "Interval-9.1.apk",
   "size": 4376721
 }
