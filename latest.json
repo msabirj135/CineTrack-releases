@@ -1,6 +1,6 @@
 {
-  "version": "9.3",
-  "notes": "- Lists: Coming up shows the next new episode of each show you're caught up on (it moved here from the Diary)\n- Lists: a Watchlist of everything on Plan to watch, with how long it'd take to watch it all\n- Lists: Favourites gathers everything you rated 9 or 10; both open a poster page with Movies and Shows",
-  "apk": "Interval-9.3.apk",
+  "version": "9.4",
+  "notes": "- Discover: a calmer page. A slimmer search bar, New in India and Language on one line, and platforms as compact chips\n- Discover: one Trending this week row with a Movies | Shows switch, instead of two rows and a tip",
+  "apk": "Interval-9.4.apk",
   "size": 4393105
 }
