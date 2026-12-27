@@ -1,6 +1,6 @@
 {
-  "version": "8.9",
-  "notes": "- Diary: with Theatre selected, a chip per theatre shows just that theatre's visits (in the list and the calendar)\n- Lists: the Theatre card is gone, as your theatre visits are all in the Diary\n- Library: the + button to add a title is back, and the greeting uses your second name",
-  "apk": "Interval-8.9.apk",
+  "version": "9.0",
+  "notes": "- Library: a calmer header with search, + Add a title and settings, and a greeting by name. One Up next row, led by your list's next title. Recently watched shows each title once, with full titles and captions. Sort sits beside the status chips\n- Diary: one card per month with full titles and theatre names, and month lines with shows and hours. Tap a month for its page, or use Jump to a month to go straight to any month. Slim streak and Next airing lines. Under Theatre, a chip per theatre\n- Lists: just your own lists, as roomy cards with a row of large posters. A list's page leads with Up next and folds what's watched\n- Fixes: titles, captions, counts and theatre names no longer get cut off",
+  "apk": "Interval-9.0.apk",
   "size": 4376721
 }
