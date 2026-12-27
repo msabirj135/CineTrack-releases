@@ -1,6 +1,6 @@
 {
-  "version": "8.1",
-  "notes": "- Lists: a tidier page: theatre and each platform side by side under Where you watched, months in one By month row, and shorter list cards\n- Lists: a list opens on what's still to watch, with Up next at the top and the watched titles folded below; add titles with the + at the top",
-  "apk": "Interval-8.1.apk",
+  "version": "8.2",
+  "notes": "- Library: a calmer page that gets to your titles sooner: just search and settings at the top, with Sort next to the status chips\n- Library: one Up next row, with your list's next title as its first card and smaller cards for the shows with episodes waiting\n- Library: Recently watched is slimmer and shows each title once",
+  "apk": "Interval-8.2.apk",
   "size": 4376721
 }
