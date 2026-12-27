@@ -1,6 +1,6 @@
 {
-  "version": "8.6",
-  "notes": "",
-  "apk": "Interval-8.6.apk",
+  "version": "8.7",
+  "notes": "- Library: Recently watched captions use two lines, so \\\"5 eps · S2 E2–E6\\\" shows in full; the tick before dates in the grid is gone\n- Lists: Where you watched is replaced by one Theatre card (platforms are on Stats)\n- Lists: By month folds every year to one line with its titles and hours; each month shows its hours too",
+  "apk": "Interval-8.7.apk",
   "size": 4376721
 }
