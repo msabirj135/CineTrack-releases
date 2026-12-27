@@ -1,6 +1,6 @@
 {
-  "version": "9.1",
-  "notes": "- Stats: a calmer page. Highlights are one card with three lines, the hours card and Activity chart are shorter, and Habits shows your longest streak, days watched and one line about your habits\n- Stats: Where you watched lists five places, one line each, with Show all for the rest; Taste shows your top five genres\n- Stats: cards are now Hours, Highlights, Activity, Where, Taste, Habits; and it's \\\"an 8\\\" now",
-  "apk": "Interval-9.1.apk",
+  "version": "9.2",
+  "notes": "- Library: your movies, shows and hours watched are back in a quiet line under the title; tap it for Stats",
+  "apk": "Interval-9.2.apk",
   "size": 4376721
 }
